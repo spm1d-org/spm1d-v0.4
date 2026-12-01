@@ -1,3 +1,5 @@
+> **spm1d 0.4 is now in maintenance.** Please upgrade to [version 0.5](https://github.com/spm1d-org/spm1d-v0.5). Bug reports are welcome here. To keep using 0.4 install it with `pip install "spm1d<0.5"`. For questions please see [spm1d.org/support](https://spm1d.org/support/).
+
 [![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)](https://www.python.org)
 [![Numpy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org)
 [![Scipy](https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)](https://scipy.org)
